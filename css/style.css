@@ -184,7 +184,7 @@ img {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    height: 140px;
+    height: 100px;
 }
 
 .logo-link {
@@ -197,9 +197,9 @@ img {
 
 /* ── LOGO — BIG AND VISIBLE ── */
 .nav-logo {
-    height: 250px;
+    height: 80px;
     width: auto;
-    max-width: 500px;
+    max-width: 350px;
     object-fit: contain;
     transition: transform 0.4s ease;
 }
@@ -210,8 +210,8 @@ img {
 
 /* Footer logo */
 .footer-logo {
-    height: 120px !important;
-    max-width: 400px !important;
+    height: 70px !important;
+    max-width: 320px !important;
     margin-bottom: 24px;
 }
 
@@ -997,8 +997,8 @@ textarea.form-control {
     }
 
     .nav-logo {
-        height: 200px;
-        max-width: 420px;
+        height: 70px;
+        max-width: 300px;
     }
 }
 
@@ -1008,8 +1008,8 @@ textarea.form-control {
     }
 
     .nav-logo {
-        height: 150px;
-        max-width: 350px;
+        height: 70px;
+        max-width: 300px;
     }
 
     .logo-link {
@@ -1129,20 +1129,20 @@ textarea.form-control {
     }
 
     .nav-logo {
-        height: 100px;
-        max-width: 280px;
+        height: 50px;
+        max-width: 220px;
     }
 
     .nav-container {
-        height: 100px;
+        height: 80px;
     }
 
     .nav-menu {
-        top: 100px;
+        top: 80px;
     }
 
     .footer-logo {
-        height: 80px !important;
+        height: 50px !important;
     }
 
     .steps-container {
